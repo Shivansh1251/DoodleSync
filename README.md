@@ -20,7 +20,7 @@ DoodleSync is a real-time collaborative whiteboard for teams, classrooms, and fr
 
 ### Requirements
 
-- Node.js 20 or newer and npm
+- Node.js 20.19.0 or later in the 20.x series, or Node.js 22.12.0 or newer (required by Vite), with npm
 - MongoDB, locally or through MongoDB Atlas
 - Email credentials for email verification and password-reset emails (optional)
 - Google OAuth credentials for Google sign-in (optional)
